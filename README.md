@@ -5,8 +5,8 @@ You inherit your grandmother's house, the door jams shut behind you, and her let
 
 This repo contains the gameplay scripts. The full Unity project is private because it uses third-party assets.
 
-![Interaction and inventory](fridge.png)
-![Item inspection](inspect.png)
+![Interaction and inventory](Screenshot_2026-12-21_151306.png)
+![Item inspection](Screenshot_2026-12-21_151252.png)
 
 ## Start here
 - `Interaction/IInteractable.cs` + `Interaction/PlayerInteractor.cs` – interface-based interaction system
