@@ -35,4 +35,4 @@ This repo contains the gameplay scripts. The full Unity project is private becau
 Unity 3D · C# · Git
 
 ## Contact
-Mihály Fábrik · misi.fabrik.21@gmail.com · [LinkedIn](https://www.linkedin.com/in/mihaly-fabrik-dev/) · [GitHub](https://github.com/Kriptykk21)
+Mihály Fábrik · misi.fabrik.21@gmail.com · [Portfolio](https://kriptykk21.github.io) · [LinkedIn](https://www.linkedin.com/in/mihaly-fabrik-dev/) · [GitHub](https://github.com/Kriptykk21)
